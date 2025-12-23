@@ -1,0 +1,10 @@
+streamlit
+psycopg2-binary
+pgvector
+google-generativeai
+python-dotenv
+pandas
+numpy
+plotly
+bcrypt
+watchdog
