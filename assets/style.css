@@ -1,0 +1,89 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+html,
+body,
+.stApp {
+    /* Changed from [class*="st-"] to specific containers to safeguard icons */
+    font-family: 'Inter', sans-serif;
+    color: #E0E0E0;
+}
+
+/* Base Background */
+.stApp {
+    background-color: #121212;
+    background-image: radial-gradient(circle at 10% 20%, rgba(0, 173, 181, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(157, 0, 255, 0.1) 0%, transparent 20%);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #1E1E1E;
+    border-right: 1px solid #333;
+}
+
+/* Cards (Glassmorphism) */
+.css-card {
+    background: rgba(45, 45, 45, 0.6);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+}
+
+.css-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 173, 181, 0.2);
+    border-color: rgba(0, 173, 181, 0.4);
+}
+
+/* Headers */
+h1,
+h2,
+h3 {
+    color: #00ADB5 !important;
+    font-weight: 700;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(135deg, #00ADB5 0%, #007F85 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.5);
+    transform: scale(1.02);
+}
+
+/* Inputs */
+.stTextInput>div>div>input {
+    background-color: #2D2D2D;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.stTextInput>div>div>input:focus {
+    border-color: #00ADB5;
+    box-shadow: 0 0 0 1px #00ADB5;
+}
+
+/* Clean up Streamlit cruft */
+/* header {visibility: hidden;} */
+/* Disabled to show Sidebar Toggle */
+footer {
+    visibility: hidden;
+}
+
+.block-container {
+    padding-top: 2rem;
+}

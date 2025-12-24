@@ -1,0 +1,7 @@
+--- DB INIT STARTING ---
+Target Database URL: postgresql://postgres:postgres@localhost:5432/datascience_platform
+Reading schema from C:\Users\haris\Downloads\Datascience Intelligence Platform\src\..\data\schema.sql...
+Executing schema...
+Database initialized successfully!
+   - Tables created (users, etc.)
+   - Extensions ensured (pgvector)

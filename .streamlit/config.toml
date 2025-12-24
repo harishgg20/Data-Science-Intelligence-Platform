@@ -1,12 +1,9 @@
-[theme]
-primaryColor = "#00ADB5"
-backgroundColor = "#1E1E1E"
-secondaryBackgroundColor = "#2D2D2D"
-textColor = "#E0E0E0"
-font = "sans serif"
-
 [server]
 headless = true
-port = 8501
+port = 8506
 enableCORS = false
 enableXsrfProtection = false
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false

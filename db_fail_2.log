@@ -1,0 +1,11 @@
+--- DB INIT STARTING ---
+Target Database URL: postgresql://postgres:postgres@localhost:5432/datascience_platform
+Reading schema from C:\Users\haris\Downloads\Datascience Intelligence Platform\src\..\data\schema.sql...
+Executing schema...
+Error initializing database: extension "vector" is not available
+HINT:  The extension must first be installed on the system where PostgreSQL is running.
+
+
+Troubleshooting:
+1. Did you run 'src/create_db.py' first?
+2. Check credentials in .env

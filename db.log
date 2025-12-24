@@ -1,0 +1,8 @@
+--- DB INIT STARTING ---
+Target Database URL: postgresql://datascience_platform:postgres@localhost:5432/datascience_platform
+Error initializing database: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "datascience_platform"
+
+
+Troubleshooting:
+1. Did you run 'src/create_db.py' first?
+2. Check credentials in .env
